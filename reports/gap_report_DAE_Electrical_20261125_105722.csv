@@ -1,0 +1,22 @@
+# TEVTA Skill-to-Industry Demand Matching System - Gap Analysis Report
+# Generated at,2026-11-25 10:57:22
+
+Section,Attribute,Value
+Program,Name,"DAE Electrical"
+Program,Type,"3-Year Diploma (DAE)"
+Program,Duration (Months),36
+Industry,Job Title,"Electrical Technician"
+Industry,Demanded Skills Count,3
+Analysis,Matched Skills Count,2
+Analysis,Missing Skills Count,1
+Analysis,Coverage Percentage,"66.67%"
+Recommendation,Strategy,"Demand-Based Recommendation"
+Recommendation,Category,"Maintain Curriculum"
+Recommendation,Title,"Targeted Module Enhancement Recommended"
+Recommendation,Rationale,"Curriculum provides solid baseline coverage at 66.7% (2 of 3 skills). Graduates possess fundamental skills but lack specialized industry competencies."
+Recommendation,Actionable Plan,"Maintain core curriculum while introducing targeted enrichment modules or elective workshops for: [Troubleshooting]."
+
+Skill Category,Skill Name,Status in Curriculum
+Demanded Skill,"Electrical Wiring",Matched (Covered in Curriculum)
+Demanded Skill,"Motor Control",Matched (Covered in Curriculum)
+Demanded Skill,"Troubleshooting",Missing (Skill Gap Detected)
